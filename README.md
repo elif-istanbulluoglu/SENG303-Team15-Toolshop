@@ -32,7 +32,7 @@ SENG303 Software Testing Capstone Project – Team 15 – Practice Software Test
 2. Product Search, Filtering and Sorting
 3. Shopping Cart and Checkout
 
-Testing is limited to the approved functional scope defined in the Phase 1 Test Plan.
+Testing is limited to the approved functional scope defined in the [Phase 1 Test Plan (v1.3)](docs/phase-1-test-plan-v1.3.pdf).
 
 ## Repository Structure
 
