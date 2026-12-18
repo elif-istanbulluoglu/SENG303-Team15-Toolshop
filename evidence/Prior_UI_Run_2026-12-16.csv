@@ -1,0 +1,31 @@
+﻿id,build,status,msg,time,attempt,note
+TC-F21-UI-01,Normal,Pass,All 51 unique catalog products across six pages checked. All and only six same-session word-prefix IDs matched hammer. Sledgehammer excluded.,2026-12-16 16:31:36 UTC+3,1,Executed through public browser UI.
+TC-F21-UI-02,Normal,Pass,Lowercase and uppercase queries each returned six unique product IDs. Sorted ID sets equal.,2026-12-16 16:31:36 UTC+3,1,Executed through public browser UI.
+TC-F21-UI-03,Normal,Pass,0 product cards. No-products message shown.,2026-12-16 16:31:36 UTC+3,1,Executed through public browser UI.
+TC-F21-UI-02,With-bugs,Pass,Both queries returned the same six unique product IDs. Equivalent product-name set also matched Normal.,2026-12-16 16:32:41 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-01,Normal,Pass,"One in-stock Pliers line, quantity 1, unit, line, and cart amounts $12.01. Combination Pliers was out of stock.",2026-12-16 16:33:10 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-02,Normal,Pass,"Pliers quantity 2, unit $12.01. Both line and cart totals $24.02.",2026-12-16 16:33:14 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-02,With-bugs,Fail,"Equivalent in-stock Pliers, unit $12.01. Quantity 2 and cart total $24.02, but the line total was $00.00.",2026-12-16 16:33:14 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-02,With-bugs,Fail,"After resetting quantity to 1 and entering 2 again, cart total $24.02 and line total $00.00.",2026-12-16 16:33:29 UTC+3,2,Repeat in same guest cart.
+TC-F31-UI-03,Normal,Pass,Removed the sole Pliers line at quantity 1. Empty cart message shown.,2026-12-16 16:33:46 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-04,Normal,Pass,Entered 0 and left quantity field. Value reset to 1. Line and cart totals remained $12.01.,2026-12-16 16:33:57 UTC+3,1,Executed through public browser UI.
+TC-F31-UI-05,Normal,Pass,Entered -1 and left quantity field. Value reset to 1. Line and cart totals remained $12.01.,2026-12-16 16:33:59 UTC+3,1,Executed through public browser UI.
+TC-F22-UI-03,Normal,Pass,"Pliers category, slider 0–200, ascending price. 10 products across 2 pages, all detail pages named Pliers category. Prices in nondecreasing order, $9.17 to $48.41.",2026-12-16 16:34:49 UTC+3,1,Executed through public browser UI.
+TC-F22-UI-01,Normal,Blocked,v0.3 exact equality fixture W absent from 51 catalog products.,2026-12-16 16:35:32 UTC+3,1,Original v0.3 oracle. Preserved as historical attempt.
+TC-F22-UI-01,Normal,Pass,"v0.4 bracket: 36 results at lower $12, 33 at $13. Pliers $12.01 included at $12 and excluded at $13. All prices within the selected range.",2026-12-16 16:35:32 UTC+3,1,Supplementary live observations matched the v0.4 bracket candidate.
+TC-F22-UI-01,With-bugs,Blocked,v0.3 exact equality fixture W absent from 27 catalog products.,2026-12-16 16:35:41 UTC+3,1,Original v0.3 oracle. Preserved as historical attempt.
+TC-F22-UI-02,With-bugs,Blocked,v0.3 exact equality fixture W absent from 27 catalog products.,2026-12-16 16:35:41 UTC+3,1,Original v0.3 oracle. Preserved as historical attempt.
+TC-F22-UI-02,Normal,Blocked,v0.3 exact equality fixture W absent from 51 catalog products.,2026-12-16 16:36:08 UTC+3,1,Original v0.3 oracle. Preserved as historical attempt.
+TC-F22-UI-02,Normal,Pass,"v0.4 bracket: 17 results at upper $12, 22 at $13. Pliers $12.01 excluded at $12 and included at $13. All prices within the selected range.",2026-12-16 16:36:08 UTC+3,1,Supplementary live observations matched the v0.4 bracket candidate.
+TC-F11-UI-05,Normal,Not Run,"The registration form displayed Weak for the input. No account submission was made, so end-to-end validation remains incomplete.",2026-12-16 16:36:39 UTC+3,1,Form precheck only.
+TC-F11-UI-06,Normal,Not Run,The first-name control accepted 41 typed characters in the front end. Registration submission was not tested.,2026-12-16 16:36:39 UTC+3,1,Form precheck only.
+TC-F12-UI-01,Normal,Blocked,The documented account A was rejected with Invalid email or password. Active test-account precondition unverified.,2026-12-16 16:36:39 UTC+3,1,Executed through public browser UI.
+TC-F32-UI-01,Normal,Blocked,Active account A could not be verified. The case was stopped at its precondition. No payment or invoice action was performed.,2026-12-16 16:37:05 UTC+3,1,"Dependent result, no checkout attempt."
+TC-F32-UI-02,Normal,Blocked,Active account A could not be verified. The case was stopped at its precondition. No payment or invoice action was performed.,2026-12-16 16:37:05 UTC+3,1,"Dependent result, no checkout attempt."
+TC-F32-UI-03,Normal,Blocked,Active account A could not be verified. The case was stopped at its precondition. No payment or invoice action was performed.,2026-12-16 16:37:05 UTC+3,1,"Dependent result, no checkout attempt."
+TC-F32-UI-04,Normal,Blocked,Active account A could not be verified. The case was stopped at its precondition. No payment or invoice action was performed.,2026-12-16 16:37:05 UTC+3,1,"Dependent result, no checkout attempt."
+TC-F32-UI-05,Normal,Blocked,Active account A could not be verified. The case was stopped at its precondition. No payment or invoice action was performed.,2026-12-16 16:37:05 UTC+3,1,"Dependent result, no checkout attempt."
+TC-F22-UI-01,With-bugs,Fail,v0.4 bracket: all 27 products still listed at both lower endpoints $12 and $13. Lowest $4.92. Pliers $12.01 included at both endpoints.,2026-12-16 16:38:08 UTC+3,1,Price-bracket candidate on equivalent $12.01 fixture.
+TC-F22-UI-02,With-bugs,Fail,v0.4 bracket: all 27 products listed at both upper endpoints $12 and $13. Highest $125.23. Pliers $12.01 incorrectly remained at upper $12.,2026-12-16 16:38:25 UTC+3,1,Price-bracket candidate on equivalent $12.01 fixture.
+TC-F22-UI-01,With-bugs,Fail,Fresh page load. Lower $12 and upper $200. Slip Joint Pliers $9.17 still listed.,2026-12-16 16:38:42 UTC+3,2,Repeat lower-bound breach with visible out-of-range product.
+TC-F22-UI-02,With-bugs,Fail,Fresh page load. Lower $0 and upper $12. Pliers $12.01 still listed.,2026-12-16 16:38:44 UTC+3,2,Repeat upper-bound breach with visible out-of-range product.

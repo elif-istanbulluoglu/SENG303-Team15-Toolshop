@@ -1,0 +1,16 @@
+Case ID,Build,Evidence and reproducibility
+TC-F11-UI-02,Normal,Independent UI repeat at 15:26:46 (16 Dec) confirmed 422 rejection. Evidence/TC-F11-UI-02_Normal_2026-12-16_rerun.png.
+TC-F11-UI-04,Normal,Independent UI repeat at 15:29:57 (16 Dec) confirmed 201 acceptance. Evidence/TC-F11-UI-04_Normal_2026-12-16_rerun.png.
+TC-F12-UI-02,Normal,Confirmed 4th-attempt lock in UI (16 Dec) and independently repeated twice in API (16 Dec & 18 Dec). Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv.
+TC-F11-API-01,Normal,Exact-18 variant 422 reproduced on 15 Dec and 16 Dec. Evidence/Postman_Normal_2026-12-15.csv & Postman_Normal_Masked_2026-12-16.csv.
+TC-F11-API-04,Normal,Age 75/76 201 reproduced on 15 Dec and 16 Dec; unique malformed email 201 confirmed on 16 Dec (OBS-07).
+TC-F12-API-02,Normal,Independent repeat with fresh active L on 18 Dec confirmed 401x3 -> 423 on 4th attempt (OBS-08). Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv.
+TC-F12-API-05,Normal,"Missing-token 500 reproduced 3 times (15, 16, 18 Dec). Verified expired JWT returned 401 on 18 Dec. Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv."
+TC-F32-UI-04,Normal,"Reproduced 3 times: 16 Dec (401, 500) and 18 Dec fresh session (unresponsive Confirm button, no invoice). Evidence/TC-F32-UI-04_Normal_2026-12-18_rerun.png."
+F32-API-10 (OBS-06),Normal,Critical PR1 expired-card invoice 201 independently repeated on 18 Dec (INV-2026000035) with fresh cart. Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv.
+TC-F12-UI-02,With-bugs,Independent manual Chrome repeat on 18 Dec with fresh account confirmed no lockout after 4 failures. Evidence/TC-F12-UI-02_WithBugs_2026-12-18_rerun.png.
+TC-F22-UI-01,With-bugs,Separate repeat confirmed at 19:22:12 UTC+3 (16 Dec). Evidence/Price_UI_v1.1_Attempts.csv.
+TC-F22-UI-02,With-bugs,Separate repeat confirmed at 19:22:24 UTC+3 (16 Dec). Evidence/Price_UI_v1.1_Attempts.csv.
+TC-F31-UI-02,With-bugs,Reproduced in two independent UI sessions (16 Dec); Line Total remained $00.00. Evidence/Prior_UI_Run_2026-12-16.csv.
+TC-F32-UI-02 / 03,With-bugs,Confirmed manually in Chrome on 18 Dec: Credit Card renders Account name/number fields instead of card/CVV. Evidence/TC-F32-UI-02_03_WithBugs_2026-12-18.png.
+TC-F32-API-09,With-bugs,Confirmed on 18 Dec: User B read User A's newly created invoice INV-2026000005 (id=11) with HTTP 200 OK. Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv.

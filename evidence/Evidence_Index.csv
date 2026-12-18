@@ -1,0 +1,67 @@
+﻿Case ID,Build,Audited result,Evidence locator,Review note
+TC-F11-UI-01,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F11-UI-02,Normal,Fail,Evidence/TC-F11-UI-02_Normal_2026-12-16.png,Independent UI repeat at 15:26:46 repeated rejection. Evidence/TC-F11-UI-02_Normal_2026-12-16_rerun.png.
+TC-F11-UI-03,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F11-UI-04,Normal,Fail,Evidence/TC-F11-UI-04_Normal_2026-12-16.png,Independent UI repeat at 15:29:57 recorded account acceptance. Evidence/TC-F11-UI-04_Normal_2026-12-16_rerun.png.
+TC-F11-UI-05,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F11-UI-06,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F12-UI-01,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F12-UI-02,Normal,Fail,Evidence/UI_Reconciled_Masked.csv,Normal original UI log marked Pass although its narrative records late lockout. Normal rerun image absent. A separate UI rerun is unverified. The API sequence independently supports the timing discrepancy.
+TC-F21-UI-01,Normal,Pass,Evidence/TC-F21-UI-01_Normal_2026-12-16.png,
+TC-F21-UI-02,Normal,Pass,Evidence/TC-F21-UI-02_Normal_2026-12-16.png + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F21-UI-03,Normal,Pass,Evidence/TC-F21-UI-03_Normal_2026-12-16.png,
+TC-F22-UI-01,Normal,Pass,Evidence/Price_UI_v1.1_2026-12-16.csv,"v1.1 approved by requester before execution. UI footer v2.5, built 2026-12-14."
+TC-F22-UI-02,Normal,Pass,Evidence/Price_UI_v1.1_2026-12-16.csv,"v1.1 approved by requester before execution. UI footer v2.5, built 2026-12-14."
+TC-F22-UI-03,Normal,Pass,Evidence/TC-F22-UI-03_Normal_2026-12-16.png,
+TC-F31-UI-01,Normal,Pass,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F31-UI-02,Normal,Pass,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,
+TC-F31-UI-03,Normal,Pass,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F31-UI-04,Normal,Pass,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F31-UI-05,Normal,Pass,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F32-UI-01,Normal,Pass,Evidence/TC-F32-UI-01_Normal_Invoice_List_2026-12-16.png and Evidence/Manual_Checkout_2026-12-16.csv,"Normal build v2.5, built 2026-12-14. Manual Chrome, version not recorded for this follow-up. Cart total confirmed by tester."
+TC-F32-UI-02,Normal,Blocked,Evidence/UI_Reconciled_Masked.csv,
+TC-F32-UI-03,Normal,Blocked,Evidence/UI_Reconciled_Masked.csv,
+TC-F32-UI-04,Normal,Fail,Evidence/Manual_Checkout_2026-12-16.csv,"Checkout failure reproduced with distinct HTTP statuses. Local observation OBS-09. Root cause unverified. Two manual attempts failed at invoice creation. HTTP 401 and 500, respectively. Evidence/Manual_Checkout_2026-12-16.csv."
+TC-F32-UI-05,Normal,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F11-API-01,Normal,Fail,"Evidence/Postman_Normal_Masked_2026-12-16.csv #8, 9, 10, 11, 12, 23, 24 and Evidence/Postman_Failure_Response_Extracts_Masked.json",Exact-age variant 422 observed on 15 and 16 December. Evidence/Postman_Normal_2026-12-15.csv and masked response #23.
+TC-F11-API-02,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #16, 17, 18, 19, 20",
+TC-F11-API-04,Normal,Fail,"Evidence/Postman_Normal_Masked_2026-12-16.csv #13, 14, 21, 25, 26, 27 and Evidence/Postman_Failure_Response_Extracts_Masked.json",Age 75/76 acceptance was observed on both dates. The malformed-email result and exact one-day-above variant have no independently repeated valid fixture.
+TC-F12-API-01,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #83, 84",
+TC-F12-API-02,Normal,Fail,"Evidence/Postman_Normal_Masked_2026-12-16.csv #85, 86, 87, 88, 89 and Evidence/Postman_Failure_Response_Extracts_Masked.json",Requests 85–89 represent one lockout sequence. Earlier account had invalid starting state. Separate comparable repeat is unverified.
+TC-F12-API-03,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #90, 91",
+TC-F12-API-05,Normal,Fail,"Evidence/Postman_Normal_Masked_2026-12-16.csv #92, 93 and Evidence/Postman_Failure_Response_Extracts_Masked.json",Missing-session 500 repeated on both dates. The expired-session variant varied. The original 15 December expiry fixture was unverified.
+TC-F12-API-07,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #94, 95",
+TC-F21-API-01,Normal,Pass,Evidence/Live_Public_Catalog_API_2026-12-16.json,Original export appears to repeat a catalog or result page.
+TC-F22-API-01,Normal,Pass,Evidence/Live_Public_Catalog_API_2026-12-16.json,Original export appears to repeat a catalog or result page.
+TC-F22-API-02,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #44,
+TC-F22-API-03,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #45,
+TC-F31-API-01,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #46, 47, 48",
+TC-F31-API-03,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #48,
+TC-F31-API-04,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #49, 50, 51, 52",
+TC-F31-API-06,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #57, 58",
+TC-F31-API-07,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #59,
+TC-F32-API-01,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #60, 61, 62",
+TC-F32-API-04,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #71,
+TC-F32-API-05,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #75, 76",
+TC-F32-API-07,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #77,
+TC-F32-API-08,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #77, 78",
+TC-F32-API-09,Normal,Pass,"Evidence/Postman_Normal_Masked_2026-12-16.csv #77, 79",
+TC-F11-API-10,Normal,Pass,Evidence/Postman_Normal_Masked_2026-12-16.csv #22,
+TC-F11-UI-03,With-bugs,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F11-UI-05,With-bugs,Pass,Evidence/UI_Reconciled_Masked.csv,
+TC-F12-UI-02,With-bugs,Fail,Evidence/TC-F12-UI-02_WithBugs_2026-12-16.png,"Recorded rerun image is byte-identical to the initial image. Independent repeat evidence remains pending. Execution narrative reports a repeat, but the two screenshots are byte-identical. Independent image evidence for the repeat is unavailable."
+TC-F21-UI-02,With-bugs,Pass,Evidence/TC-F21-UI-02_WithBugs_2026-12-16.png + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot corroborates this behavior.
+TC-F22-UI-01,With-bugs,Fail,Evidence/Price_UI_v1.1_2026-12-16.csv,v1.1 approved by requester before execution. Repeat 2026-12-16 19:22:12 UTC+3. page title v5.0 with bugs; footer build ID unrecorded. Separate repeat confirmed at 19:22:12 UTC+3. Evidence/Price_UI_v1.1_Attempts.csv.
+TC-F22-UI-02,With-bugs,Fail,Evidence/Price_UI_v1.1_2026-12-16.csv,v1.1 approved by requester before execution. Repeat 2026-12-16 19:22:24 UTC+3. page title v5.0 with bugs; footer build ID unrecorded. Separate repeat confirmed at 19:22:24 UTC+3. Evidence/Price_UI_v1.1_Attempts.csv.
+TC-F31-UI-02,With-bugs,Fail,Evidence/UI_Reconciled_Masked.csv + Evidence/Prior_UI_Run_2026-12-16.csv,Independent browser pilot repeated the zero line total with an equivalent in-stock product. Team run reports a repeat. A separate UI pilot also reproduced the zero line total at quantity 2. Evidence/Prior_UI_Run_2026-12-16.csv.
+TC-F32-UI-02,With-bugs,Blocked,Evidence/UI_Reconciled_Masked.csv,
+TC-F32-UI-03,With-bugs,Blocked,Evidence/UI_Reconciled_Masked.csv,
+TC-F12-API-01,With-bugs,Pass,Evidence/Postman_WithBugs_Masked_2026-12-16.csv #4–5,
+TC-F22-API-01,With-bugs,Pass,Evidence/Live_Public_Catalog_API_2026-12-16.json,
+TC-F32-API-09,With-bugs,Blocked,"Evidence/Postman_WithBugs_Masked_2026-12-16.csv #7, 9",Security-sensitive observation retained at status level. No valid cross-build pair.
+TC-F32-UI-02,Normal,Screenshot,Evidence/TC-F32-UI-02_Normal_2026-12-18.png,2026-12-18 18:38 UTC+3,Zeynep Nur Karabay,Manual Chrome: expired card 11/2026 rejected inline; Check payment disabled (Pass).
+TC-F32-UI-03,Normal,Screenshot,Evidence/TC-F32-UI-03_Normal_2026-12-18.png,2026-12-18 18:39 UTC+3,Zeynep Nur Karabay,Manual Chrome: 2-digit CVV '12' rejected inline; Check payment disabled (Pass).
+TC-F32-UI-04,Normal,Screenshot,Evidence/TC-F32-UI-04_Normal_2026-12-18_rerun.png,2026-12-18 18:45 UTC+3,Zeynep Nur Karabay,"Manual Chrome 3rd repeat: Bank Transfer shows Payment was successful, Confirm button unresponsive (Fail / OBS-09 / Issue #7)."
+TC-F32-UI-02 / 03,With-bugs,Screenshot,Evidence/TC-F32-UI-02_03_WithBugs_2026-12-18.png,2026-12-18 18:41 UTC+3,Zeynep Nur Karabay,Manual Chrome: Credit Card selection renders Account name/number fields instead of card/expiry/CVV (Fail).
+TC-F12-UI-02,With-bugs,Screenshot,Evidence/TC-F12-UI-02_WithBugs_2026-12-18_rerun.png,2026-12-18 18:42 UTC+3,Zeynep Nur Karabay,Manual Chrome independent repeat: no lockout after 4 failed logins; valid login reached My account (Fail).
+OBS-03 / OBS-06 / OBS-08 / TC-F32-API-09,Normal & With-bugs,Masked CSV,Evidence/Closeout_Rerun_v2_Masked_2026-12-18.csv,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,"Newman v6.2.3 closeout rerun: OBS-06 (201 INV-2026000035), OBS-08 (4th attempt 423), OBS-03 (500 missing / 401 verified expired), WB TC-F32-API-09 (200 leak of INV-2026000005)."

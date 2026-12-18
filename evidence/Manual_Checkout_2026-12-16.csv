@@ -1,0 +1,4 @@
+﻿Case ID,Build,Attempt,Result,Observed time,Tester,Payment check HTTP,Invoice HTTP,Invoice number,Cart total,Invoice total,Note
+TC-F32-UI-01,Normal,1,Pass,2026-12-16 19:10:44 UTC+3,"Team member, manual Chrome",200,201,INV-2026000011,$9.17,$9.17,"Tester confirmed the cart total in chat. The attached response, invoice list and invoice detail agree. Supplemental cart screenshot at 19:13, captured after invoice creation, shows the same 1 x Slip Joint Pliers and $9.17 total: Evidence/TC-F32-UI-01_Normal_Cart_Support_2026-12-16_1913.png"
+TC-F32-UI-04,Normal,1,Fail,2026-12-16 approx. 18:55 UTC+3,"Team member, manual Chrome",200,401,,,,No invoice confirmation in the screenshot.
+TC-F32-UI-04,Normal,2,Fail,2026-12-16 approx. 19:00 UTC+3,"Team member, manual Chrome",200,500,,,,Same checkout symptom with a different HTTP status. Cause unverified.

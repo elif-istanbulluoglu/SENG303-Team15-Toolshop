@@ -1,0 +1,26 @@
+Toolshop UI pilot, 16 December 2026, UTC+3
+Evidence below transcribes observed browser state. In-app Chromium version unrecorded.
+Normal UI footer: v2.5, built 2026-12-14, Angular 20.0.5. With-bugs: page title v5.0 with bugs.
+
+Normal hammer and HAMMER, same-session product ID sets:
+Claw Hammer with Shock Reduction Grip 01M9ZF0Z4ZHVWS8NZNJYQHF8VX
+Hammer 01M9ZF0Z5175ZEPNFN400H7DNC
+Claw Hammer 01M9ZF0Z534137R602JP531BQ8
+Thor Hammer 01M9ZF0Z55RJ266H68379GNSZD
+Claw Hammer with Fiberglass Handle 01M9ZF0Z59T6D4JRVDQ2TYRV9Q
+Court Hammer 01M9ZF0Z5BATCVG9ERSDKG622E
+
+Equivalent cart item Pliers, category Pliers, in stock, $12.01.
+Normal product ID 01M9ZF0Z4RM7EPZ3BQ07ZVQ8GX. With-bugs product name and amount verified in its own UI.
+Normal qty 2: line $24.02, cart $24.02. With-bugs qty 2: line $00.00, cart $24.02.
+Cart IDs and account credentials are excluded. Guest cart was cleared or reset through the UI between applicable checks; cart ID turnover was not verified.
+
+Normal filtered Pliers category detail badges checked for 10 products over two pages.
+Ascending price order: 9.17, 9.99, 9.99, 9.99, 9.99, 9.99, 12.01, 14.15, 14.24, 48.41.
+Normal range 12..200: 36 items. Range 13..200: 33. Range 0..12: 17. Range 0..13: 22.
+With-bugs range 12..200 and 13..200 each rendered 27 items, min 4.92; 0..12 and 0..13 each rendered 27 items, max 125.23.
+Reruns showed $9.17 at lower bound $12 and $12.01 at upper bound $12.
+
+Normal account A sign-in: Invalid email or password. No account submission or payment took place.
+Registration form only: Weak displayed for short lowercase test input. First name accepted 41 typed characters before submit.
+Registration lookup only: selected TR with postcode 06500 and house number 10. Form populated city Yalova with blank state. Checkout tuple remains unverified.

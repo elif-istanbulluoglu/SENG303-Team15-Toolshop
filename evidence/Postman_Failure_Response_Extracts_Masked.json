@@ -1,0 +1,130 @@
+{
+  "provenance": "Selected response fields read from the supplied Newman exports. Identifiers, bodies containing payment data, tokens and request headers are excluded.",
+  "responses": [
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F11-API-04",
+      "request_number": 13,
+      "http_status": 201,
+      "safe_response_fields": {
+        "returned_id_present": true
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F11-API-04",
+      "request_number": 21,
+      "http_status": 201,
+      "safe_response_fields": {
+        "returned_id_present": true
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F11-API-01",
+      "request_number": 23,
+      "http_status": 422,
+      "safe_response_fields": {
+        "dob_validation_messages": [
+          "Customer must be 18 years old."
+        ]
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F11-API-04",
+      "request_number": 26,
+      "http_status": 201,
+      "safe_response_fields": {
+        "returned_id_present": true
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F11-API-04",
+      "request_number": 27,
+      "http_status": 201,
+      "safe_response_fields": {
+        "returned_id_present": true
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "OBS-06",
+      "request_number": 82,
+      "http_status": 201,
+      "safe_response_fields": {
+        "returned_id_present": true,
+        "invoice_number_present": true
+      }
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-02",
+      "request_number": 85,
+      "http_status": 401,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-02",
+      "request_number": 86,
+      "http_status": 401,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-02",
+      "request_number": 87,
+      "http_status": 401,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-02",
+      "request_number": 88,
+      "http_status": 423,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-02",
+      "request_number": 89,
+      "http_status": 423,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-05",
+      "request_number": 92,
+      "http_status": 500,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "Normal",
+      "case_or_observation": "TC-F12-API-05",
+      "request_number": 93,
+      "http_status": 200,
+      "safe_response_fields": {
+        "access_token_present": true
+      }
+    },
+    {
+      "build": "With-bugs",
+      "case_or_observation": "TC-F32-API-09",
+      "request_number": 7,
+      "http_status": 422,
+      "safe_response_fields": {}
+    },
+    {
+      "build": "With-bugs",
+      "case_or_observation": "TC-F32-API-09",
+      "request_number": 9,
+      "http_status": 200,
+      "safe_response_fields": {
+        "returned_id_present": true,
+        "invoice_number_present": true
+      }
+    }
+  ]
+}

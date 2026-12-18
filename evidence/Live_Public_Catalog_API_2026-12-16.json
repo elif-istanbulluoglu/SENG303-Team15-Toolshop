@@ -1,0 +1,471 @@
+{
+  "run_start_utc3": "2026-12-16T17:03:56+03:00",
+  "results": [
+    {
+      "build": "Normal",
+      "host": "https://api.practicesoftwaretesting.com",
+      "catalog_pages": [
+        {
+          "requested_page": 1,
+          "response_page": 1,
+          "last_page": 6,
+          "status": 200,
+          "count": 9,
+          "total": 50
+        },
+        {
+          "requested_page": 2,
+          "response_page": 2,
+          "last_page": 6,
+          "status": 200,
+          "count": 9,
+          "total": 50
+        },
+        {
+          "requested_page": 3,
+          "response_page": 3,
+          "last_page": 6,
+          "status": 200,
+          "count": 9,
+          "total": 50
+        },
+        {
+          "requested_page": 4,
+          "response_page": 4,
+          "last_page": 6,
+          "status": 200,
+          "count": 9,
+          "total": 50
+        },
+        {
+          "requested_page": 5,
+          "response_page": 5,
+          "last_page": 6,
+          "status": 200,
+          "count": 9,
+          "total": 50
+        },
+        {
+          "requested_page": 6,
+          "response_page": 6,
+          "last_page": 6,
+          "status": 200,
+          "count": 5,
+          "total": 50
+        }
+      ],
+      "catalog_whole_price": [],
+      "price": {
+        "test": "TC-F22-API-01",
+        "pages": [
+          {
+            "requested_page": 1,
+            "response_page": 1,
+            "last_page": 2,
+            "status": 200,
+            "count": 9,
+            "total": 18
+          },
+          {
+            "requested_page": 2,
+            "response_page": 2,
+            "last_page": 2,
+            "status": 200,
+            "count": 9,
+            "total": 18
+          }
+        ],
+        "P": {
+          "id": "01M9ZJETKRSXCCGPT3GDY4K9DG",
+          "name": "Combination Pliers",
+          "price": "14.15",
+          "stock": null
+        },
+        "Q": {
+          "id": "01M9ZJETM7ZJFEZX37HF3TJPJD",
+          "name": "Bolt Cutters",
+          "price": "48.41",
+          "stock": null
+        },
+        "bounds": [
+          "14.15",
+          "48.41"
+        ],
+        "endpoint_membership": {
+          "01M9ZJETKRSXCCGPT3GDY4K9DG": true,
+          "01M9ZJETM7ZJFEZX37HF3TJPJD": true
+        },
+        "result": "Pass",
+        "products": [
+          {
+            "id": "01M9ZJETKRSXCCGPT3GDY4K9DG",
+            "name": "Combination Pliers",
+            "price": "14.15",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETM7ZJFEZX37HF3TJPJD",
+            "name": "Bolt Cutters",
+            "price": "48.41",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETMA25K7PC0GTZQFR9A7",
+            "name": "Long Nose Pliers",
+            "price": "14.24",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNB4E0QZ6KA54BFA5W1",
+            "name": "Sledgehammer",
+            "price": "17.75",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNF4XB123AANTGPJMHY",
+            "name": "Claw Hammer with Fiberglass Handle",
+            "price": "20.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNJAQCCFYY0710A9NA7",
+            "name": "Court Hammer",
+            "price": "18.63",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNQ773QKNAYM5RFB1HW",
+            "name": "Adjustable Wrench",
+            "price": "20.33",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNXTGGRRXCZF3D83PQA",
+            "name": "Open-end Spanners (Set)",
+            "price": "38.51",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETPBM6PDHZMNWNJZQENK",
+            "name": "Wood Carving Chisels",
+            "price": "45.23",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETPENN5GMW413Q25X5FS",
+            "name": "Swiss Woodcarving Chisels",
+            "price": "22.96",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETPS9HEDM27G9BEHEY7D",
+            "name": "Square Ruler",
+            "price": "15.75",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETPVW045Y050QGNPHP5S",
+            "name": "Safety Goggles",
+            "price": "24.26",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETPXSZGMVGFSPREGVWH2",
+            "name": "Safety Helmet Face Shield",
+            "price": "35.62",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETQ9XMDBE8XDFSDT2YND",
+            "name": "Protective Gloves",
+            "price": "21.42",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETQDDCH8PDF94J56C0ZP",
+            "name": "Super-thin Protection Gloves",
+            "price": "38.45",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETQH8HV0Q2KHVYR7QKBD",
+            "name": "Construction Helmet",
+            "price": "41.29",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETQPAT8R8ZVXAJ5PFSFM",
+            "name": "Ear Protection",
+            "price": "18.58",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETS2W2X938VJ4ARJ9QQE",
+            "name": "Cordless Drill 12V",
+            "price": "46.5",
+            "stock": null
+          }
+        ]
+      },
+      "search": {
+        "test": "TC-F21-API-01",
+        "lower_pages": [
+          {
+            "requested_page": 1,
+            "response_page": 1,
+            "last_page": 1,
+            "status": 200,
+            "count": 6,
+            "total": 6
+          }
+        ],
+        "upper_pages": [
+          {
+            "requested_page": 1,
+            "response_page": 1,
+            "last_page": 1,
+            "status": 200,
+            "count": 6,
+            "total": 6
+          }
+        ],
+        "expected": [
+          {
+            "id": "01M9ZJETMMQ1XVXTW0N2NZNG6N",
+            "name": "Claw Hammer with Shock Reduction Grip",
+            "price": "13.41",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETMTYR1B08ZAS2PGPBSM",
+            "name": "Hammer",
+            "price": "12.58",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN23TQZ5QXANA5VZASQ",
+            "name": "Claw Hammer",
+            "price": "11.48",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN8BX6YMNE1PJZGYXT1",
+            "name": "Thor Hammer",
+            "price": "11.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNF4XB123AANTGPJMHY",
+            "name": "Claw Hammer with Fiberglass Handle",
+            "price": "20.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNJAQCCFYY0710A9NA7",
+            "name": "Court Hammer",
+            "price": "18.63",
+            "stock": null
+          }
+        ],
+        "lower": [
+          {
+            "id": "01M9ZJETMMQ1XVXTW0N2NZNG6N",
+            "name": "Claw Hammer with Shock Reduction Grip",
+            "price": "13.41",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETMTYR1B08ZAS2PGPBSM",
+            "name": "Hammer",
+            "price": "12.58",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN23TQZ5QXANA5VZASQ",
+            "name": "Claw Hammer",
+            "price": "11.48",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN8BX6YMNE1PJZGYXT1",
+            "name": "Thor Hammer",
+            "price": "11.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNF4XB123AANTGPJMHY",
+            "name": "Claw Hammer with Fiberglass Handle",
+            "price": "20.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNJAQCCFYY0710A9NA7",
+            "name": "Court Hammer",
+            "price": "18.63",
+            "stock": null
+          }
+        ],
+        "upper": [
+          {
+            "id": "01M9ZJETMMQ1XVXTW0N2NZNG6N",
+            "name": "Claw Hammer with Shock Reduction Grip",
+            "price": "13.41",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETMTYR1B08ZAS2PGPBSM",
+            "name": "Hammer",
+            "price": "12.58",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN23TQZ5QXANA5VZASQ",
+            "name": "Claw Hammer",
+            "price": "11.48",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETN8BX6YMNE1PJZGYXT1",
+            "name": "Thor Hammer",
+            "price": "11.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNF4XB123AANTGPJMHY",
+            "name": "Claw Hammer with Fiberglass Handle",
+            "price": "20.14",
+            "stock": null
+          },
+          {
+            "id": "01M9ZJETNJAQCCFYY0710A9NA7",
+            "name": "Court Hammer",
+            "price": "18.63",
+            "stock": null
+          }
+        ],
+        "result": "Pass"
+      }
+    },
+    {
+      "build": "With-bugs",
+      "host": "https://api-with-bugs.practicesoftwaretesting.com",
+      "catalog_pages": [
+        {
+          "requested_page": 1,
+          "response_page": 1,
+          "last_page": 3,
+          "status": 200,
+          "count": 9,
+          "total": 26
+        },
+        {
+          "requested_page": 2,
+          "response_page": 2,
+          "last_page": 3,
+          "status": 200,
+          "count": 9,
+          "total": 26
+        },
+        {
+          "requested_page": 3,
+          "response_page": 3,
+          "last_page": 3,
+          "status": 200,
+          "count": 8,
+          "total": 26
+        }
+      ],
+      "catalog_whole_price": [],
+      "price": {
+        "test": "TC-F22-API-01",
+        "pages": [
+          {
+            "requested_page": 1,
+            "response_page": 1,
+            "last_page": 1,
+            "status": 200,
+            "count": 9,
+            "total": 9
+          }
+        ],
+        "P": {
+          "id": "1",
+          "name": "Combination Pliers",
+          "price": "14.15",
+          "stock": 11
+        },
+        "Q": {
+          "id": "3",
+          "name": "Bolt Cutters",
+          "price": "48.41",
+          "stock": 11
+        },
+        "bounds": [
+          "14.15",
+          "48.41"
+        ],
+        "endpoint_membership": {
+          "1": true,
+          "3": true
+        },
+        "result": "Pass",
+        "products": [
+          {
+            "id": "1",
+            "name": "Combination Pliers",
+            "price": "14.15",
+            "stock": 11
+          },
+          {
+            "id": "3",
+            "name": "Bolt Cutters",
+            "price": "48.41",
+            "stock": 11
+          },
+          {
+            "id": "4",
+            "name": "Long Nose Pliers",
+            "price": "14.24",
+            "stock": 0
+          },
+          {
+            "id": "10",
+            "name": "Sledgehammer",
+            "price": "17.75",
+            "stock": 11
+          },
+          {
+            "id": "11",
+            "name": "Claw Hammer with Fiberglass Handle",
+            "price": "20.14",
+            "stock": 11
+          },
+          {
+            "id": "12",
+            "name": "Court Hammer",
+            "price": "18.63",
+            "stock": 11
+          },
+          {
+            "id": "14",
+            "name": "Adjustable Wrench",
+            "price": "20.33",
+            "stock": 11
+          },
+          {
+            "id": "16",
+            "name": "Open-end Spanners (Set)",
+            "price": "38.51",
+            "stock": 11
+          },
+          {
+            "id": "26",
+            "name": "Cordless Drill 12V",
+            "price": "46.5",
+            "stock": 11
+          }
+        ]
+      }
+    }
+  ]
+}

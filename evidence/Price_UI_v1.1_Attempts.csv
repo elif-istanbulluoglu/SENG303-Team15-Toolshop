@@ -1,0 +1,7 @@
+﻿Case ID,Build,Attempt,Result,Observed time,Result counts at 12 / 13,Out-of-range counts at 12 / 13,Pliers at 12 / 13,Page evidence
+TC-F22-UI-01,Normal,1,Pass,2026-12-16 19:21:35 UTC+3,38 / 33,0 / 0,Present / Absent,Evidence/Price_UI_v1.1_2026-12-16.csv
+TC-F22-UI-02,Normal,1,Pass,2026-12-16 19:21:49 UTC+3,12 / 17,0 / 0,Absent / Present,Evidence/Price_UI_v1.1_2026-12-16.csv
+TC-F22-UI-01,With-bugs,1,Fail,2026-12-16 19:21:35 UTC+3,26 / 26,4 / 7,Present / Present,Evidence/Price_UI_v1.1_2026-12-16.csv
+TC-F22-UI-01,With-bugs,2,Fail,2026-12-16 19:22:12 UTC+3,26 / 26,4 / 7,Present / Present,Evidence/Price_UI_v1.1_2026-12-16.csv
+TC-F22-UI-02,With-bugs,1,Fail,2026-12-16 19:21:49 UTC+3,26 / 26,22 / 19,Present / Present,Evidence/Price_UI_v1.1_2026-12-16.csv
+TC-F22-UI-02,With-bugs,2,Fail,2026-12-16 19:22:24 UTC+3,26 / 26,22 / 19,Present / Present,Evidence/Price_UI_v1.1_2026-12-16.csv

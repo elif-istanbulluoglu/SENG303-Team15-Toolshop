@@ -1,0 +1,23 @@
+Req #,Request Name,HTTP Status,Passed Assertions,Failed Assertions,Timestamp (UTC+3),Tester,Masked Notes
+1,R0 Get Product P,200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+2,R1 Register/Recreate Account A (t15.a.1216@example.com),201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+3,R2 Login Account A,200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+4,OBS-06 Rerun Step 1: Create fresh cart,201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+5,OBS-06 Rerun Step 2: Add P x1,200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+6,OBS-06 Rerun Step 3: POST /invoices with EXPIRED card (11/2026),201,0,1,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-06 independent repeat: HTTP 201 invoice INV-2026000035 created with expired card 11/2026
+7,OBS-08 Rerun Step 1: Register fresh L,201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+8,OBS-08 Rerun Step 2: Verify L active (200),200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+9,OBS-08 Rerun Attempt 1 (wrong pw),401,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+10,OBS-08 Rerun Attempt 2 (wrong pw),401,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+11,OBS-08 Rerun Attempt 3 (wrong pw - Plan expects 423),401,0,1,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-08 independent repeat: 3rd wrong pw returned 401 instead of 423
+12,OBS-08 Rerun Attempt 4 (wrong pw - locks 423),423,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-08 independent repeat: 4th wrong pw locked account with 423
+13,OBS-08 Rerun Attempt 5 (correct pw while locked),423,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-08 independent repeat: correct pw blocked with 423 while locked
+14,OBS-03 Rerun Step 1: Verify JWT expired on /users/me (401),401,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-03 expiry proof: GET /users/me returned 401 confirming JWT expired
+15,OBS-03 Rerun Step 2: GET /users/refresh no token,500,0,1,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-03 repeat: GET /users/refresh without token returned 500 Server Error
+16,OBS-03 Rerun Step 3: GET /users/refresh with verified expired JWT,401,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,OBS-03 repeat: GET /users/refresh with verified expired JWT returned 401
+17,WB Register A,201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+18,WB Register B,201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+19,WB Login A,200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+20,WB Create Invoice A (with user_id),201,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,"WB TC-F32-API-09 setup: User A (id=4) created invoice INV-2026000005 (id=11, total=28.30) -> 201"
+21,WB Login B,200,1,0,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,
+22,WB TC-F32-API-09: User B reads User A's new INV_A,200,1,1,2026-12-18 18:36 UTC+3,Arda Yağız Selvi / Zeynep Nur Karabay,WB TC-F32-API-09: User B (id=5) read User A invoice id=11 -> HTTP 200 OK (unauthorized leak)
